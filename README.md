@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SIPERLAB - Sistem Peminjaman Ruangan & Inventaris Kampus / Lab
 
 Sistem Informasi Manajemen Peminjaman Ruangan & Inventaris Kampus / Laboratorium berbasis **PHP Native (OOP)** dengan arsitektur **MVC Murni (Model - View - Controller)** tanpa menggunakan framework external.
@@ -105,3 +106,7 @@ Sistem telah dilengkapi dengan **100 Data Lengkap** pada masing-masing tabel:
 > **Tips Memuat 100 Data ke MySQL:**
 > 1. Pastikan modul **Apache** dan **MySQL** di XAMPP Control Panel sudah aktif.
 > 2. Pada halaman login (`http://localhost/TugasAkhir-PemrogramanWeb2/index.php?page=login`), Anda dapat mengklik tombol **"Muat Ulang Database (100 Record Lengkap)"**, atau cukup impor file [database/db_peminjaman.sql](file:///c:/xampp/htdocs/TugasAkhir-PemrogramanWeb2/database/db_peminjaman.sql) via phpMyAdmin.
+=======
+# siperlab
+php tugas akhir
+>>>>>>> 30ca8bec1d1f3a363a5fff0cf1e09bfefb2c552e
