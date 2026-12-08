@@ -1,0 +1,424 @@
+/* ========================================================
+   Sistem Peminjaman Ruangan & Lab (SIPERLAB)
+   Stylesheet - Human-Crafted, Clean Campus Portal Style
+   ======================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+html {
+    overflow-y: scroll;
+    scrollbar-gutter: stable;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+    font-size: 0.885rem;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body.modal-open {
+    padding-right: 0 !important;
+}
+
+.modal {
+    padding-right: 0 !important;
+}
+
+main {
+    flex: 1;
+}
+
+/* Micro Spacing Utilities */
+.p-2\.5 { padding: 0.65rem !important; }
+.p-3\.5 { padding: 1.15rem !important; }
+.gap-1\.5 { gap: 0.375rem !important; }
+.g-2\.5 { --bs-gutter-x: 0.75rem; --bs-gutter-y: 0.75rem; }
+.me-1\.5 { margin-right: 0.375rem !important; }
+.ms-1\.5 { margin-left: 0.375rem !important; }
+.mb-2\.5 { margin-bottom: 0.75rem !important; }
+.mb-0\.5 { margin-bottom: 0.125rem !important; }
+
+/* ========================================================
+   Navbar
+   ======================================================== */
+.navbar-custom {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    padding-top: 0.65rem;
+    padding-bottom: 0.65rem;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: #0f172a !important;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    letter-spacing: -0.01em;
+}
+
+.navbar-brand i {
+    font-size: 1.3rem;
+    color: #2563eb;
+}
+
+.nav-link {
+    font-weight: 500;
+    font-size: 0.85rem;
+    color: #475569 !important;
+    padding: 0.45rem 0.75rem !important;
+    border-radius: 5px;
+    transition: color 0.15s, background-color 0.15s;
+}
+
+.nav-link:hover {
+    color: #0f172a !important;
+    background-color: #f1f5f9;
+}
+
+.nav-link.active {
+    color: #2563eb !important;
+    background-color: #eff6ff;
+    font-weight: 600;
+}
+
+/* ========================================================
+   Cards & Layout
+   ======================================================== */
+.card-custom {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.04);
+}
+
+.card-header-clean,
+.card-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 0.85rem 1.25rem;
+    font-weight: 600;
+}
+
+/* Stat & Metric Cards */
+.metric-card,
+.stat-box {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1.15rem 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.03);
+}
+
+.metric-label,
+.stat-box .stat-title {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.25rem;
+}
+
+.metric-value,
+.stat-box .stat-count {
+    font-size: 1.65rem;
+    font-weight: 700;
+    line-height: 1.15;
+    color: #0f172a;
+}
+
+.metric-icon,
+.stat-box .stat-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    flex-shrink: 0;
+}
+
+/* ========================================================
+   Status Badges (Standard Semantic)
+   ======================================================== */
+.badge {
+    font-weight: 500;
+    padding: 0.35em 0.65em;
+    border-radius: 5px;
+    letter-spacing: 0.01em;
+}
+
+.badge-status-menunggu {
+    background-color: #fef3c7 !important;
+    color: #92400e !important;
+    border: 1px solid #fde68a !important;
+}
+
+.badge-status-disetujui {
+    background-color: #dcfce7 !important;
+    color: #166534 !important;
+    border: 1px solid #bbf7d0 !important;
+}
+
+.badge-status-selesai {
+    background-color: #dbeafe !important;
+    color: #1e40af !important;
+    border: 1px solid #bfdbfe !important;
+}
+
+.badge-status-ditolak {
+    background-color: #fee2e2 !important;
+    color: #991b1b !important;
+    border: 1px solid #fecaca !important;
+}
+
+.badge-status-dibatalkan {
+    background-color: #f1f5f9 !important;
+    color: #475569 !important;
+    border: 1px solid #cbd5e1 !important;
+}
+
+/* ========================================================
+   Tables
+   ======================================================== */
+.table-custom {
+    vertical-align: middle;
+    margin-bottom: 0;
+    font-size: 0.85rem;
+}
+
+.table-custom thead th {
+    background-color: #f8fafc;
+    color: #475569;
+    font-weight: 600;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 0.75rem 1rem;
+    white-space: nowrap;
+}
+
+.table-custom tbody td {
+    padding: 0.85rem 1rem;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.table-custom tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+/* ========================================================
+   Form & Controls
+   ======================================================== */
+.form-label {
+    font-size: 0.825rem;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 0.35rem;
+}
+
+.form-control, .form-select {
+    border-radius: 6px;
+    border: 1px solid #cbd5e1;
+    font-size: 0.865rem;
+    padding: 0.5rem 0.75rem;
+    color: #1e293b;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.form-control::placeholder {
+    color: #94a3b8;
+}
+
+.btn {
+    font-weight: 500;
+    font-size: 0.85rem;
+    border-radius: 6px;
+    padding: 0.45rem 0.9rem;
+    transition: all 0.15s ease-in-out;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+.btn-sm {
+    padding: 0.3rem 0.65rem;
+    font-size: 0.8rem;
+    border-radius: 5px;
+}
+
+.btn:disabled, .btn.disabled {
+    opacity: 0.5;
+    cursor: not-allowed !important;
+    pointer-events: auto !important;
+}
+
+/* ========================================================
+   Room Catalog Card
+   ======================================================== */
+.room-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.room-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.room-thumb,
+.room-card-media {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+/* Schedule Slot Item */
+.schedule-slot {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-left: 3px solid #2563eb;
+    padding: 8px 12px;
+    border-radius: 5px;
+    margin-bottom: 6px;
+    font-size: 0.825rem;
+}
+
+/* User Avatar Box */
+.avatar-badge,
+.user-avatar-box {
+    width: 34px;
+    height: 34px;
+    border-radius: 6px;
+    background-color: #f1f5f9;
+    color: #334155;
+    font-weight: 600;
+    font-size: 0.775rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border: 1px solid #e2e8f0;
+}
+
+/* ========================================================
+   Modals
+   ======================================================== */
+.modal-content {
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+.modal-header {
+    background-color: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 0.85rem 1.25rem;
+}
+
+.modal-footer {
+    background-color: #f8fafc;
+    border-top: 1px solid #e2e8f0;
+    padding: 0.75rem 1.25rem;
+}
+
+/* ========================================================
+   SweetAlert2 Custom Styling
+   ======================================================== */
+.swal2-popup {
+    font-family: inherit !important;
+    border-radius: 10px !important;
+    padding: 1.5rem !important;
+    border: 1px solid #e2e8f0 !important;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1) !important;
+}
+
+.swal2-title {
+    font-size: 1.15rem !important;
+    font-weight: 700 !important;
+    color: #0f172a !important;
+}
+
+.swal2-html-container {
+    font-size: 0.875rem !important;
+    color: #475569 !important;
+    line-height: 1.5 !important;
+}
+
+.swal2-actions button {
+    font-size: 0.85rem !important;
+    font-weight: 500 !important;
+    border-radius: 6px !important;
+    padding: 0.5rem 1.1rem !important;
+}
+
+/* ========================================================
+   Progress & Analytics Widgets
+   ======================================================== */
+.progress {
+    background-color: #f1f5f9;
+    border-radius: 9999px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    transition: width 0.4s ease;
+    border-radius: 9999px;
+}
+
+/* ========================================================
+   Footer
+   ======================================================== */
+footer {
+    border-top: 1px solid #e2e8f0;
+    background: #ffffff;
+    font-size: 0.825rem;
+    color: #64748b;
+}
+
+/* ========================================================
+   Print Formats
+   ======================================================== */
+@media print {
+    .no-print, .navbar, footer, .btn, .dropdown {
+        display: none !important;
+    }
+    body {
+        background: #ffffff !important;
+        font-size: 11pt;
+    }
+    .card-custom {
+        border: none !important;
+        box-shadow: none !important;
+    }
+    .print-only {
+        display: block !important;
+    }
+}
